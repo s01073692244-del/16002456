@@ -618,6 +618,25 @@ footer ul a:hover{color:#B0832A!important}
 footer *{border-color:#EAD49C}
 footer .ftel{color:#B0832A!important}
 footer a[href="#top"]{color:#2A2F38!important}
+
+/* 취소·환불 규정 */
+#refund{padding:80px 0}
+.rf-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px}
+.rf-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 32px;box-shadow:0 18px 40px -30px rgba(60,50,30,.35)}
+.rf-card h3{font-size:21px;font-weight:900;color:var(--ink);margin:0 0 16px;letter-spacing:-.03em}
+.rf-tbl{width:100%;border-collapse:collapse;font-size:16px}
+.rf-tbl th,.rf-tbl td{text-align:left!important;padding:14px 0;border-top:1px solid var(--line);vertical-align:middle}
+.rf-tbl tr:first-child th,.rf-tbl tr:first-child td{border-top:2px solid #2A2F38}
+.rf-tbl th{font-weight:600;color:var(--body);width:52%;padding-right:12px}
+.rf-tbl th b{color:var(--ink)}
+.rf-tbl td{font-weight:700;color:var(--ink)}
+.rf-ok{color:#16A34A;font-weight:900}
+.rf-cut{color:#D7141A;font-weight:900}
+.rf-list{margin:0;padding-left:18px;display:grid;gap:9px;font-size:15px;color:var(--body)}
+.rf-list b{color:var(--ink)}
+.rf-note{margin:16px 0 0;font-size:14px;color:var(--muted)}
+.rf-note a{color:#B0832A}
+@media(max-width:900px){#refund{padding:52px 0}.rf-grid{grid-template-columns:1fr;gap:16px}.rf-card{padding:22px 18px}.rf-tbl{font-size:14.5px}.rf-tbl th{width:50%}.rf-card h3{font-size:19px}}
 </style>
 </head>
 <body>
@@ -1058,6 +1077,40 @@ footer a[href="#top"]{color:#2A2F38!important}
   </div>
 </section>
 
+
+<!-- ===== 취소·환불 규정 ===== -->
+<section id="refund">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eb">REFUND</span>
+      <h2>취소·환불 규정</h2>
+      <p>오토바이 · 다마스 · 라보 · 1톤 화물운송과 퀵서비스에 적용됩니다.</p>
+    </div>
+    <div class="rf-grid">
+      <div class="rf-card">
+        <h3>고객 사정으로 취소하는 경우</h3>
+        <table class="rf-tbl">
+          <tr><th>기사가 상차지에 <b>도착하기 전</b> 취소</th><td><span class="rf-ok">전액 환불</span></td></tr>
+          <tr><th>기사가 상차지에 <b>도착한 뒤</b> 취소</th><td><span class="rf-cut">운송요금의 50% 공제</span> 후 환불</td></tr>
+          <tr><th>상차 후 고객 요청으로 운송 중단</th><td>실제 운송한 거리의 요금을 공제한 뒤 환불</td></tr>
+        </table>
+        <p class="rf-note">※ 적용 차종: 오토바이, 다마스, 라보, 1톤</p>
+      </div>
+      <div class="rf-card">
+        <h3>공통 사항</h3>
+        <ul class="rf-list">
+          <li>당사 사정(차량 고장, 배차 불가 등)으로 운송하지 못한 경우 <b>전액 환불</b>합니다.</li>
+          <li>천재지변, 도로 통제 등 불가항력으로 운송하지 못한 경우 <b>전액 환불</b>합니다.</li>
+          <li>카드 결제는 승인 취소로 환불하며, 카드사에 따라 영업일 기준 3~7일이 걸릴 수 있습니다.</li>
+          <li>현금 · 계좌이체 결제는 고객이 알려준 계좌로 환불합니다.</li>
+          <li>운송 중 화물이 파손 · 분실된 경우 관련 법령과 표준약관에 따라 배상합니다.</li>
+        </ul>
+        <p class="rf-note">취소 · 환불 문의 <a href="tel:16002456"><b>1600-2456</b></a> (24시간)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== 배차현황 ===== -->
 <section id="dispatch" class="bg-sky">
   <div class="wrap">
@@ -1164,7 +1217,7 @@ footer a[href="#top"]{color:#2A2F38!important}
     </div>
     <div class="fbot">
       <span>© <span id="yr"></span> 전국퀵이사화물. All rights reserved.</span>
-      <span>홈페이지 요금은 예시이며 실제 운임은 상담 후 확정됩니다.</span>
+      <span><a href="#refund" style="font-weight:800;text-decoration:underline">취소·환불 규정</a> · 홈페이지 요금은 예시이며 실제 운임은 상담 후 확정됩니다.</span>
     </div>
   </div>
 </footer>
