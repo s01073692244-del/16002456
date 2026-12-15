@@ -1435,14 +1435,14 @@ footer a[href="#top"]{color:#2A2F38!important}
   });
 
 
-  // 모바일: 실시간 상담접수를 메인 슬라이드 바로 아래로 이동 (PC에서는 원래 자리)
+  // 모바일: 실시간 상담접수를 주문접수 바로 아래로 이동 (PC에서는 원래 자리)
   (() => {
     const live = document.getElementById('live'), stage = document.getElementById('heroSlider');
     if (!live || !stage) return;
     const home = document.createComment('live-home'); live.parentNode.insertBefore(home, live);
     const mq = matchMedia('(max-width:720px)');
     const place = () => {
-      if (mq.matches) { if (live.parentNode !== stage.parentNode) stage.after(live); }
+      if (mq.matches) { const of = document.getElementById('orderForm'); const anchor = (of && of.parentNode === stage.parentNode) ? of : stage; if (live.previousElementSibling !== anchor) anchor.after(live); }
       else if (live.previousSibling !== home) home.after(live);
       if (typeof startRoll === 'function') startRoll();
     };
